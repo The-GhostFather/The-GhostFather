@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="ghost.gif" alt="Banner" width="100%" />
+  <img src="ghostface.gif" alt="Banner" width="100%" />
 </p>
 
 ### 👻 The GhostFather
