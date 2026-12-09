@@ -1,16 +1,15 @@
-## Hi there 👋
+<p align="center">
+  <img src="ghost.gif" alt="Banner" width="100%" />
+</p>
 
-<!--
-**The-GhostFather/The-GhostFather** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👻 The GhostFather
 
-Here are some ideas to get you started:
+Developing scripts, systems, and automation for **FiveM**, **Games**, **Bots**, and **Databases** — focused on performance, stability, and clean architecture.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎮 **FiveM & Games:** Custom gameplay scripts, NUI interfaces, MLOs, and server-side systems.
+- 🤖 **Bots & Automation:** Custom bots and integrations for **Discord**, **Telegram**, and web panels.
+- 🗄️ **Databases:** Structured schemas, queries, and real-time sync for game servers and bots.
+
+### 🛠️ Stack
+
+![Stack](stack-ghostfather.png)
