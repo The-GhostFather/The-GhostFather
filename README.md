@@ -12,4 +12,4 @@ Developing scripts, systems, and automation for **FiveM**, **Games**, **Bots**, 
 
 ### 🛠️ Stack
 
-![Stack](stack-ghostfather.png)
+![Stack](stack.png)
